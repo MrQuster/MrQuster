@@ -1,9 +1,9 @@
 {
- "key": "aa387575",
- "stars": 6,
+ "key": "3f0094f8",
+ "stars": 7,
  "contributions": 248,
  "repos": 4,
- "followers": 1,
+ "followers": 2,
  "languages": [
   [
    "Rust",
@@ -217,6 +217,15 @@
    ]
   },
   {
+   "name": "MrQuster",
+   "url": "https://github.com/MrQuster/MrQuster",
+   "text": "Material 3 Expressive GitHub profile",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "MQ-Launcher",
    "url": "https://github.com/MrQuster/MQ-Launcher",
    "text": "Быстрый модульный лаунчер Minecraft на Rust (Windows и Linux) · Fabric, Quilt, Forge, NeoForge · Modrinth & CurseForge · Discord RPC",
@@ -235,15 +244,6 @@
     "launcher",
     "linux"
    ]
-  },
-  {
-   "name": "MrQuster",
-   "url": "https://github.com/MrQuster/MrQuster",
-   "text": "Material 3 Expressive GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
   }
  ]
 }
