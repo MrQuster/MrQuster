@@ -1,17 +1,13 @@
 {
- "key": "a8f35dd5",
- "stars": 7,
- "contributions": 248,
- "repos": 4,
+ "key": "8e0c4d9",
+ "stars": 2,
+ "contributions": 222,
+ "repos": 2,
  "followers": 2,
  "languages": [
   [
    "Rust",
    4486139
-  ],
-  [
-   "Kotlin",
-   1016966
   ],
   [
    "Python",
@@ -77,7 +73,7 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 10,
     "day": 25,
     "today": false
    },
@@ -111,9 +107,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -124,43 +124,6 @@
   "longest": 5
  },
  "pins": [
-  {
-   "name": "HyperBoost",
-   "url": "https://github.com/MrQuster/HyperBoost",
-   "text": "Volume booster and equalizer for Android with Xiaomi Hyper Island and Liquid Glass UI",
-   "fork": false,
-   "stars": 3,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "audio",
-    "hyperos",
-    "jetpack-compose",
-    "kotlin",
-    "liquid-glass",
-    "volume-booster"
-   ]
-  },
-  {
-   "name": "HyperPlay",
-   "url": "https://github.com/MrQuster/HyperPlay",
-   "text": "Local music player for Android with Liquid Glass UI, 64-bit Biquad DSP, and Xiaomi Hyper Island support",
-   "fork": false,
-   "stars": 2,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "audio-player",
-    "exoplayer",
-    "hyperos",
-    "jetpack-compose",
-    "kotlin",
-    "liquid-glass",
-    "media3",
-    "music-player",
-    "xiaomi"
-   ]
-  },
   {
    "name": "MQ-Launcher",
    "url": "https://github.com/MrQuster/MQ-Launcher",
@@ -183,43 +146,6 @@
   }
  ],
  "all": [
-  {
-   "name": "HyperBoost",
-   "url": "https://github.com/MrQuster/HyperBoost",
-   "text": "Volume booster and equalizer for Android with Xiaomi Hyper Island and Liquid Glass UI",
-   "fork": false,
-   "stars": 3,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "audio",
-    "hyperos",
-    "jetpack-compose",
-    "kotlin",
-    "liquid-glass",
-    "volume-booster"
-   ]
-  },
-  {
-   "name": "HyperPlay",
-   "url": "https://github.com/MrQuster/HyperPlay",
-   "text": "Local music player for Android with Liquid Glass UI, 64-bit Biquad DSP, and Xiaomi Hyper Island support",
-   "fork": false,
-   "stars": 2,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "audio-player",
-    "exoplayer",
-    "hyperos",
-    "jetpack-compose",
-    "kotlin",
-    "liquid-glass",
-    "media3",
-    "music-player",
-    "xiaomi"
-   ]
-  },
   {
    "name": "MrQuster",
    "url": "https://github.com/MrQuster/MrQuster",
