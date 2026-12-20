@@ -1,7 +1,7 @@
 {
- "key": "d2dd7498",
+ "key": "4aa583a5",
  "stars": 2,
- "contributions": 230,
+ "contributions": 232,
  "repos": 3,
  "followers": 2,
  "languages": [
@@ -95,7 +95,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 20,
     "today": true
    },
@@ -108,14 +108,14 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [
   {
    "name": "MQ-Launcher",
    "url": "https://github.com/MrQuster/MQ-Launcher",
-   "text": "Быстрый модульный лаунчер Minecraft на Rust (Windows и Linux) · Fabric, Quilt, Forge, NeoForge · Modrinth & CurseForge · Discord RPC",
+   "text": "Быстрый модульный лаунчер Minecraft на Rust с оптическим Liquid Glass (wgpu/WGSL) · Fabric, Quilt, Forge, NeoForge · Modrinth & CurseForge · Discord RPC",
    "fork": false,
    "stars": 1,
    "language": "Rust",
@@ -146,7 +146,7 @@
   {
    "name": "MQ-Launcher",
    "url": "https://github.com/MrQuster/MQ-Launcher",
-   "text": "Быстрый модульный лаунчер Minecraft на Rust (Windows и Linux) · Fabric, Quilt, Forge, NeoForge · Modrinth & CurseForge · Discord RPC",
+   "text": "Быстрый модульный лаунчер Minecraft на Rust с оптическим Liquid Glass (wgpu/WGSL) · Fabric, Quilt, Forge, NeoForge · Modrinth & CurseForge · Discord RPC",
    "fork": false,
    "stars": 1,
    "language": "Rust",
