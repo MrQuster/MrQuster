@@ -10,9 +10,13 @@ on:
     paths:
       - profile.json
       - .profile/icons.json
-      - assets/spotlight-mq-dark.svg
-      - assets/spotlight-mq-light.svg
+      - custom/spotlight-mq-dark.svg
+      - custom/spotlight-mq-light.svg
       - .github/workflows/expressive-profile.yml
+
+concurrency:
+  group: expressive-profile
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -35,14 +39,14 @@ jobs:
           spotlight = (
               '<a href="https://github.com/MrQuster/MQ-Launcher">'
               '<picture>'
-              '<source media="(prefers-color-scheme: dark)" srcset="assets/spotlight-mq-dark.svg">'
-              '<img src="assets/spotlight-mq-light.svg" width="100%" alt="MQ Launcher v2.9.0 — Optical Liquid Glass">'
+              '<source media="(prefers-color-scheme: dark)" srcset="custom/spotlight-mq-dark.svg">'
+              '<img src="custom/spotlight-mq-light.svg" width="100%" alt="MQ Launcher v2.9.0 — Optical Liquid Glass">'
               '</picture></a>'
           )
 
           # Remove any existing spotlight to stay idempotent
           s = re.sub(
-              r'<a href="https://github\.com/MrQuster/MQ-Launcher"><picture>.*?spotlight-mq-light\.svg.*?</picture></a>\s*',
+              r'<a href="https://github\.com/MrQuster/MQ-Launcher"><picture>.*?(?:assets|custom)/spotlight-mq-light\.svg.*?</picture></a>\s*',
               '',
               s,
               flags=re.S,
@@ -55,13 +59,13 @@ jobs:
           )
           if len(cards) == 3:
               row = "&nbsp;".join(re.sub(r'width="[^"]+"', 'width="32.5%"', c) for c in cards)
-              s = block_re.sub(spotlight + "\n\n" + row + "\n", s, count=1)
+              s = block_re.sub(spotlight + "\n\n" + row + "\n\n", s, count=1)
           elif len(cards) == 2:
               row = "&nbsp;".join(re.sub(r'width="[^"]+"', 'width="49%"', c) for c in cards)
-              s = block_re.sub(spotlight + "\n\n" + row + "\n", s, count=1)
+              s = block_re.sub(spotlight + "\n\n" + row + "\n\n", s, count=1)
           elif len(cards) == 1:
               row = re.sub(r'width="[^"]+"', 'width="100%"', cards[0])
-              s = block_re.sub(spotlight + "\n\n" + row + "\n", s, count=1)
+              s = block_re.sub(spotlight + "\n\n" + row + "\n\n", s, count=1)
 
           with open("README.md", "w", encoding="utf-8") as f:
               f.write(s)
