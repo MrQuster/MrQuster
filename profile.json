@@ -3,7 +3,7 @@
   "login": "MrQuster",
   "seed": "#104080",
   "seedFromAvatar": true,
-  "scheme": "tonalSpot",
+  "scheme": "expressive",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -23,7 +23,7 @@
   "hero": {
     "greeting": "Hi, I'm · Привет, я",
     "name": "MrQuster",
-    "subtitle": "Rust, Android & Python developer.\nРазработка на Rust, Kotlin и Python.",
+    "subtitle": "Rust, wgpu/WGSL, Kotlin & Python developer.\nСоздатель MQ Launcher с оптическим Liquid Glass и нативных утилит.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
@@ -38,6 +38,10 @@
       {
         "icon": "brand:python",
         "label": "Python"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "Linux"
       }
     ]
   },
@@ -46,15 +50,15 @@
     "items": [
       {
         "icon": "deployed_code",
-        "label": "MQ Launcher in Rust (egui) / Лаунчер Minecraft на Rust"
-      },
-      {
-        "icon": "music_note",
-        "label": "Android audio & Liquid Glass UI (HyperPlay, HyperBoost)"
+        "label": "MQ Launcher — модульный лаунчер Minecraft на Rust / wgpu с оптическим Liquid Glass"
       },
       {
         "icon": "bolt",
-        "label": "Linux, Android & desktop utilities / Утилиты и инструменты"
+        "label": "WGSL-шейдеры преломления (Snell / dispersion) и выразительный UI"
+      },
+      {
+        "icon": "music_note",
+        "label": "Android audio & Liquid Glass UI (HyperPlay, HyperBoost) + Linux утилиты"
       }
     ]
   },
@@ -88,6 +92,10 @@
           {
             "icon": "brand:linux",
             "label": "Linux"
+          },
+          {
+            "icon": "desktop_windows",
+            "label": "Windows"
           }
         ]
       },
@@ -101,6 +109,10 @@
           {
             "icon": "brand:githubactions",
             "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:gradle",
+            "label": "Gradle"
           }
         ]
       }
@@ -110,10 +122,20 @@
     "source": "manual",
     "repos": [
       "MQ-Launcher",
-      "HyperPlay",
-      "HyperBoost"
+      "happytime-resourcepack"
     ],
-    "overrides": {},
+    "overrides": {
+      "MQ-Launcher": {
+        "icon": "deployed_code",
+        "shape": "clover",
+        "text": "Модульный лаунчер Minecraft на Rust + wgpu с оптическим Liquid Glass (v2.9.0) · Fabric, Forge, NeoForge, Modrinth & CurseForge"
+      },
+      "happytime-resourcepack": {
+        "icon": "palette",
+        "shape": "gem",
+        "text": "Minecraft 1.21.4 Resource Pack — кастомные 3D-модели и текстуры для сервера HappyTime"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -144,21 +166,21 @@
     "card": true,
     "items": [
       {
-        "icon": "book_2",
-        "label": "All repositories · Репозитории",
-        "url": "https://github.com/MrQuster?tab=repositories",
-        "style": "filled"
-      },
-      {
         "icon": "deployed_code",
         "label": "MQ Launcher",
         "url": "https://github.com/MrQuster/MQ-Launcher",
+        "style": "filled"
+      },
+      {
+        "icon": "download",
+        "label": "Скачать v2.9.0 · Download",
+        "url": "https://github.com/MrQuster/MQ-Launcher/releases/latest",
         "style": "tonal"
       },
       {
-        "icon": "music_note",
-        "label": "HyperPlay",
-        "url": "https://github.com/MrQuster/HyperPlay",
+        "icon": "book_2",
+        "label": "Репозитории · Repos",
+        "url": "https://github.com/MrQuster?tab=repositories",
         "style": "tonal"
       }
     ]
