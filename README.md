@@ -6,6 +6,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack · Стек"></picture>
 
+<a href="https://github.com/MrQuster/MQ-Launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="custom/spotlight-mq-dark.svg"><img src="custom/spotlight-mq-light.svg" width="100%" alt="MQ Launcher v2.9.0 — Optical Liquid Glass"></picture></a>
+
 <a href="https://github.com/MrQuster/MQ-Launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mq-launcher-dark.svg"><img src="assets/project-mq-launcher-light.svg" width="49%" alt="MQ-Launcher"></picture></a>&nbsp;<a href="https://github.com/MrQuster/happytime-resourcepack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-happytime-resourcepack-dark.svg"><img src="assets/project-happytime-resourcepack-light.svg" width="49%" alt="happytime-resourcepack"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity · Активность"></picture>
