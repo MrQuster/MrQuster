@@ -1,5 +1,5 @@
 {
- "key": "9c9c6f0d",
+ "key": "de94b9bc",
  "stars": 3,
  "contributions": 250,
  "repos": 5,
@@ -143,6 +143,15 @@
     "launcher",
     "linux"
    ]
+  },
+  {
+   "name": "MQGram",
+   "url": "https://github.com/MrQuster/MQGram",
+   "text": "Native Rust Telegram client for Arch Linux with a compact interface and local sessions.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
   }
  ],
  "all": [
