@@ -1,21 +1,21 @@
 {
- "key": "de94b9bc",
+ "key": "f23d457e",
  "stars": 3,
- "contributions": 250,
- "repos": 5,
+ "contributions": 259,
+ "repos": 6,
  "followers": 2,
  "languages": [
   [
    "Rust",
-   4845593
-  ],
-  [
-   "Python",
-   100320
+   5142312
   ],
   [
    "QML",
-   74955
+   288007
+  ],
+  [
+   "Python",
+   237962
   ],
   [
    "WGSL",
@@ -23,7 +23,7 @@
   ],
   [
    "JavaScript",
-   3150
+   23575
   ]
  ],
  "days": [
@@ -108,7 +108,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 13,
     "day": 28,
     "today": true
    },
@@ -183,6 +183,15 @@
     "launcher",
     "linux"
    ]
+  },
+  {
+   "name": "serpantinum-dynamic-island",
+   "url": "https://github.com/MrQuster/serpantinum-dynamic-island",
+   "text": "Dynamic Island for Serpantinum. Media controls, a drop shelf, shared notes, calendar and AI client activity in one compact desktop panel.",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
   },
   {
    "name": "MQGram",
