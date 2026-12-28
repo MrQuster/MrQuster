@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="MQGram — native Rust Telegram client">
+ <defs><linearGradient id="bg" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#e8f4f9"/><stop offset="1" stop-color="#ffffff"/></linearGradient><linearGradient id="accent" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#007b9b"/><stop offset="1" stop-color="#3785cf"/></linearGradient></defs>
+ <rect x="1" y="1" width="838" height="178" rx="27" fill="url(#bg)" stroke="#adcedc" stroke-width="1.4"/>
+ <circle cx="96" cy="90" r="55" fill="url(#accent)" opacity=".92"/>
+ <path d="M61 87 L130 57 L117 118 L96 101 L85 113 L85 96 Z" fill="#f7fcff"/>
+ <path d="M85 96 L130 57 L96 101" stroke="#548aa1" stroke-width="2" fill="none"/>
+ <text x="178" y="42" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#007b9b">NATIVE RUST · ARCH LINUX</text>
+ <text x="178" y="87" font-family="sans-serif" font-size="36" font-weight="700" fill="#153446">MQGram</text>
+ <text x="178" y="115" font-family="sans-serif" font-size="15" fill="#45667b">Независимый Telegram-клиент · local sessions · themes</text>
+ <rect x="178" y="132" width="111" height="28" rx="14" fill="#ffffff" stroke="#adcedc"/><text x="233.5" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#153446">Rust / egui</text>
+ <rect x="300" y="132" width="122" height="28" rx="14" fill="#ffffff" stroke="#adcedc"/><text x="361" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#153446">Arch x86_64</text>
+ <text x="790" y="95" text-anchor="end" font-size="14" font-family="sans-serif" font-weight="700" fill="#007b9b">PROJECT ↗</text>
+ </svg>

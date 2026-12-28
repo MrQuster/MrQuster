@@ -12,6 +12,8 @@ on:
       - .profile/icons.json
       - custom/spotlight-mq-dark.svg
       - custom/spotlight-mq-light.svg
+      - custom/spotlight-mqgram-dark.svg
+      - custom/spotlight-mqgram-light.svg
       - .github/workflows/expressive-profile.yml
 
 concurrency:
@@ -43,6 +45,12 @@ jobs:
               '<img src="custom/spotlight-mq-light.svg" width="100%" alt="MQ Launcher v2.9.0 — Optical Liquid Glass">'
               '</picture></a>'
           )
+
+          mqgram = '<a href="https://github.com/MrQuster/MQGram"><picture><source media="(prefers-color-scheme: dark)" srcset="custom/spotlight-mqgram-dark.svg"><img src="custom/spotlight-mqgram-light.svg" width="100%" alt="MQGram — native Rust Telegram client"></picture></a>'
+          spotlight += "\n\n" + mqgram
+
+          # Remove existing MQGram spotlight to stay idempotent
+          s = s.replace(mqgram, "")
 
           # Remove any existing spotlight to stay idempotent
           s = re.sub(
