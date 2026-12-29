@@ -1,21 +1,21 @@
 {
- "key": "b1113fb",
+ "key": "93e0fc85",
  "stars": 3,
- "contributions": 264,
- "repos": 6,
+ "contributions": 262,
+ "repos": 5,
  "followers": 2,
  "languages": [
   [
    "Rust",
-   5142312
+   4732769
   ],
   [
    "QML",
-   419040
+   432952
   ],
   [
    "Python",
-   259015
+   208905
   ],
   [
    "WGSL",
@@ -23,7 +23,7 @@
   ],
   [
    "JavaScript",
-   33021
+   34989
   ]
  ],
  "days": [
@@ -108,12 +108,12 @@
     "today": false
    },
    {
-    "c": 17,
+    "c": 12,
     "day": 28,
     "today": false
    },
    {
-    "c": 1,
+    "c": 4,
     "day": 29,
     "today": true
    },
@@ -147,15 +147,6 @@
     "launcher",
     "linux"
    ]
-  },
-  {
-   "name": "MQGram",
-   "url": "https://github.com/MrQuster/MQGram",
-   "text": "Native Rust Telegram client for Arch Linux with a compact interface and local sessions.",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
   }
  ],
  "all": [
@@ -195,15 +186,6 @@
    "fork": false,
    "stars": 0,
    "language": "QML",
-   "topics": []
-  },
-  {
-   "name": "MQGram",
-   "url": "https://github.com/MrQuster/MQGram",
-   "text": "Native Rust Telegram client for Arch Linux with a compact interface and local sessions.",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
    "topics": []
   },
   {
