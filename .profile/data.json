@@ -1,6 +1,6 @@
 {
- "key": "5f1762ec",
- "stars": 3,
+ "key": "bb30144c",
+ "stars": 4,
  "contributions": 272,
  "repos": 5,
  "followers": 2,
@@ -164,6 +164,15 @@
    "topics": []
   },
   {
+   "name": "serpantinum-dynamic-island",
+   "url": "https://github.com/MrQuster/serpantinum-dynamic-island",
+   "text": "Dynamic Island for Serpantinum. Media controls, a drop shelf, shared notes, calendar and AI client activity in one compact desktop panel.",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
    "name": "MQ-Launcher",
    "url": "https://github.com/MrQuster/MQ-Launcher",
    "text": "Быстрый модульный лаунчер Minecraft на Rust с оптическим Liquid Glass (wgpu/WGSL) · Fabric, Quilt, Forge, NeoForge · Modrinth & CurseForge · Discord RPC",
@@ -182,15 +191,6 @@
     "launcher",
     "linux"
    ]
-  },
-  {
-   "name": "serpantinum-dynamic-island",
-   "url": "https://github.com/MrQuster/serpantinum-dynamic-island",
-   "text": "Dynamic Island for Serpantinum. Media controls, a drop shelf, shared notes, calendar and AI client activity in one compact desktop panel.",
-   "fork": false,
-   "stars": 0,
-   "language": "QML",
-   "topics": []
   },
   {
    "name": "serpantinum-live-translate",
