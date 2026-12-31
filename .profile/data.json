@@ -1,17 +1,17 @@
 {
- "key": "6a252cf1",
+ "key": "80bf4109",
  "stars": 4,
- "contributions": 286,
- "repos": 6,
+ "contributions": 308,
+ "repos": 8,
  "followers": 2,
  "languages": [
   [
    "Rust",
-   4732769
+   4787891
   ],
   [
    "Python",
-   782353
+   1441323
   ],
   [
    "QML",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 22,
     "day": 31,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 5
  },
  "pins": [
@@ -203,6 +203,24 @@
     "launcher",
     "linux"
    ]
+  },
+  {
+   "name": "AK820-Stock-Studio",
+   "url": "https://github.com/MrQuster/AK820-Stock-Studio",
+   "text": "Native Linux companion for AJAZZ AK820 Pro stock firmware",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "AJ159-Studio",
+   "url": "https://github.com/MrQuster/AJ159-Studio",
+   "text": "Native Linux configurator for AJAZZ AJ159 Apex mouse and 8K receiver dock",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "echo-of-floor",
